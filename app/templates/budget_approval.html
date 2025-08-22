@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Budget Approval: {{ request.title }}</h3>
+<form method="POST">
+{{ form.hidden_tag() }}
+<div class="mb-3">{{ form.cost.label }} {{ form.cost(class="form-control") }}</div>
+<div class="form-check mb-3">{{ form.approve_budget(class="form-check-input") }} {{ form.approve_budget.label }}</div>
+<div class="mb-3">{{ form.submit(class="btn btn-primary") }}</div>
+</form>
+{% endblock %}
